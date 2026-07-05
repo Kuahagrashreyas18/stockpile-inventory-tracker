@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-accent-50: #eefcfa;
+  --color-accent-100: #d4f5f0;
+  --color-accent-200: #ace9e1;
+  --color-accent-300: #78d6ca;
+  --color-accent-400: #45b9ab;
+  --color-accent-500: #2b9c8f;
+  --color-accent-600: #1f7d74;
+  --color-accent-700: #1c645e;
+  --color-accent-800: #1a504c;
+  --color-accent-900: #194340;
+  --color-accent-950: #092624;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
